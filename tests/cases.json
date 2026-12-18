@@ -1,0 +1,12 @@
+{
+  "mapping_gen": {
+    "arc": true,
+    "out": "tests/conformance/mapping_gen.out",
+    "src": "tests/conformance/mapping_gen.zan"
+  },
+  "mapping_profile": {
+    "arc": true,
+    "out": "tests/conformance/mapping_profile.out",
+    "src": "tests/conformance/mapping_profile.zan"
+  }
+}
